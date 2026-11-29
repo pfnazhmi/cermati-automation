@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Check today’s gold price</description>
+   <name>TC2</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>34439a79-828e-4f78-a86f-ec279647f978</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Sorting Pasar Uang list</description>
+   <name>TC1</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0516c226-c475-4908-8cfe-3f1f1c273f53</testCaseGuid>
+</TestCaseEntity>
